@@ -8,3 +8,14 @@ pnpm-debug.log*
 .agents
 .gemini
 skills-lock.json
+# --- local environment / secrets (never commit these) ---
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.netrc
