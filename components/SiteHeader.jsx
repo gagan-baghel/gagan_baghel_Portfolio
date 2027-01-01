@@ -42,6 +42,7 @@ export default function SiteHeader({ projectPage = false }) {
         </nav>
 
         <div className="nav-actions">
+          <a className="nav-link" href="https://gagan-baghel-portfolio-2022.vercel.app">Last portfolio</a>
           {projectPage ? (
             <a
               href={githubProfile}
